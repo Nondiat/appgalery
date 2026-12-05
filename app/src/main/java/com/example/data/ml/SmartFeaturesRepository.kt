@@ -23,6 +23,7 @@ import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withContext
+import java.io.File
 
 private const val TAG = "SmartFeaturesRepo"
 
@@ -33,7 +34,22 @@ data class LabelResult(
 
 class SmartFeaturesRepository(private val context: Context) {
 
+    @Synchronized
+    private fun ensureMlKitAccelerationStorage() {
+        runCatching {
+            val dir = File(context.filesDir, "com.google.mlkit.acceleration")
+            if (!dir.exists()) {
+                dir.mkdirs()
+            }
+            val analyticsFile = File(dir, "com.google.perception.acceleration_analytics_storage_v2.")
+            if (!analyticsFile.exists()) {
+                analyticsFile.createNewFile()
+            }
+        }
+    }
+
     private val imageLabeler by lazy {
+        ensureMlKitAccelerationStorage()
         ImageLabeling.getClient(
             ImageLabelerOptions.Builder()
                 .setConfidenceThreshold(0.55f)
@@ -42,6 +58,7 @@ class SmartFeaturesRepository(private val context: Context) {
     }
 
     private val textRecognizer by lazy {
+        ensureMlKitAccelerationStorage()
         TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
     }
 
@@ -63,6 +80,7 @@ class SmartFeaturesRepository(private val context: Context) {
     }
 
     suspend fun labelImage(uri: Uri): List<LabelResult> = withContext(Dispatchers.IO) {
+        ensureMlKitAccelerationStorage()
         val bitmap = ThumbnailLoader.loadFullBitmap(context, uri, maxDimension = 1024)
             ?: return@withContext emptyList()
         try {
@@ -70,10 +88,9 @@ class SmartFeaturesRepository(private val context: Context) {
             val labels = imageLabeler.process(image).await()
             labels.map { LabelResult(it.text, it.confidence) }
         } catch (e: Exception) {
+            if (e is kotlinx.coroutines.CancellationException) throw e
             Log.w(TAG, "Image labeling failed for $uri", e)
             emptyList()
-        } finally {
-            bitmap.recycle()
         }
     }
 
@@ -88,12 +105,14 @@ class SmartFeaturesRepository(private val context: Context) {
             val translated = ruToEnTranslator.translate(query).await()
             translated.ifBlank { query }
         } catch (e: Exception) {
+            if (e is kotlinx.coroutines.CancellationException) throw e
             Log.w(TAG, "RU->EN translation failed, using original query", e)
             query
         }
     }
 
     suspend fun recognizeLatinText(bitmap: Bitmap): String = withContext(Dispatchers.Default) {
+        ensureMlKitAccelerationStorage()
         val image = InputImage.fromBitmap(bitmap, 0)
         val result = textRecognizer.process(image).await()
         result.text.trim()

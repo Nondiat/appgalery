@@ -1,0 +1,243 @@
+<resources>
+    <string name="app_name">Галерея</string>
+
+    <!-- Navigation -->
+    <string name="nav_photos">Фото</string>
+    <string name="nav_albums">Альбомы</string>
+    <string name="nav_search">Поиск</string>
+
+    <!-- Permissions -->
+    <string name="permission_title">Нужен доступ к медиа</string>
+    <string name="permission_rationale">Галерее нужен доступ к вашим фото и видео для отображения, организации и редактирования на устройстве.</string>
+    <string name="permission_grant">Разрешить доступ</string>
+    <string name="permission_open_settings">Открыть настройки</string>
+    <string name="permission_partial_banner">Включён частичный доступ. Видны только выбранные фото и видео.</string>
+    <string name="permission_select_more">Выбрать ещё</string>
+
+    <!-- Photos Screen -->
+    <string name="view_days">Дни</string>
+    <string name="view_months">Месяцы</string>
+    <string name="view_years">Годы</string>
+    <string name="sort_title">Сортировка</string>
+    <string name="sort_date_desc">Сначала новые</string>
+    <string name="sort_date_asc">Сначала старые</string>
+    <string name="sort_size_desc">Сначала большие</string>
+    <string name="sort_name_asc">По имени (А–Я)</string>
+    <string name="selected_count">Выбрано: %1$d</string>
+    <string name="action_select_all">Выбрать все</string>
+    <string name="action_clear_selection">Снять выбор</string>
+    <string name="action_favorite">В избранное</string>
+    <string name="action_unfavorite">Убрать из избранного</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_move_to_trash">В корзину</string>
+    <string name="action_move_to_private">В приватный альбом</string>
+    <string name="empty_photos_title">Фото и видео пока нет</string>
+    <string name="empty_photos_subtitle">Сделайте снимок или предоставьте доступ к папкам с медиа.</string>
+    <string name="today">Сегодня</string>
+    <string name="yesterday">Вчера</string>
+
+    <!-- Albums -->
+    <string name="album_camera">Камера</string>
+    <string name="album_screenshots">Скриншоты</string>
+    <string name="album_videos">Видео</string>
+    <string name="album_favorites">Избранное</string>
+    <string name="album_device_folders">Папки устройства</string>
+    <string name="album_utilities">Инструменты</string>
+    <string name="album_trash">Корзина</string>
+    <string name="album_private">Приватный альбом</string>
+    <string name="album_free_up_space">Освободить место</string>
+    <string name="album_items_count">Объектов: %1$d</string>
+    <string name="empty_album">В альбоме пусто</string>
+
+    <!-- Viewer -->
+    <string name="action_back">Назад</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_info">Сведения</string>
+    <string name="action_ocr">Распознать текст</string>
+    <string name="action_cutout">Вырезать объект</string>
+    <string name="action_ai_eraser">ИИ-ластик</string>
+    <string name="action_ai_expand">Расширить кадр</string>
+    <string name="action_more">Ещё</string>
+    <string name="playback_speed">Скорость</string>
+    <string name="info_title">Информация</string>
+    <string name="info_filename">Имя файла</string>
+    <string name="info_path">Путь</string>
+    <string name="info_date">Дата</string>
+    <string name="info_resolution">Разрешение</string>
+    <string name="info_size">Размер</string>
+    <string name="info_duration">Длительность</string>
+    <string name="info_camera">Камера</string>
+    <string name="info_exposure">Параметры съёмки</string>
+    <string name="info_location">Геопозиция</string>
+    <string name="info_none">Недоступно</string>
+
+    <!-- Trash -->
+    <string name="trash_title">Корзина</string>
+    <string name="trash_subtitle">Удалённые файлы хранятся 14 дней, после чего удаляются навсегда.</string>
+    <string name="trash_days_left">Осталось %1$d дн.</string>
+    <string name="trash_expired">Срок истёк</string>
+    <string name="trash_restore">Восстановить</string>
+    <string name="trash_delete_forever">Удалить навсегда</string>
+    <string name="trash_empty_action">Очистить корзину</string>
+    <string name="trash_empty_title">Корзина пуста</string>
+    <string name="trash_empty_subtitle">Удалённые файлы хранятся здесь 14 дней.</string>
+    <string name="trash_expired_banner">Срок хранения (14 дн.) истёк для файлов: %1$d. Подтвердите удаление.</string>
+    <string name="trash_remove_expired">Удалить просроченные</string>
+    <string name="trash_confirm_permanent">Удалить выбранные файлы навсегда? Это действие нельзя отменить.</string>
+
+    <!-- Photo Editor -->
+    <string name="editor_title">Редактор фото</string>
+    <string name="editor_undo">Отменить</string>
+    <string name="editor_redo">Повторить</string>
+    <string name="editor_reset">Сбросить</string>
+    <string name="editor_compare">Удерживайте для сравнения</string>
+    <string name="editor_save">Сохранить</string>
+    <string name="editor_save_copy">Как копию</string>
+    <string name="editor_replace_original">Заменить оригинал</string>
+    <string name="editor_tab_crop">Кадр</string>
+    <string name="editor_tab_adjust">Коррекция</string>
+    <string name="editor_tab_filters">Фильтры</string>
+    <string name="editor_tab_markup">Разметка</string>
+    <string name="editor_tab_text">Текст</string>
+    <string name="crop_free">Свободно</string>
+    <string name="crop_1_1">1:1</string>
+    <string name="crop_4_3">4:3</string>
+    <string name="crop_16_9">16:9</string>
+    <string name="crop_rotate">Поворот 90°</string>
+    <string name="crop_flip_h">Отразить Г</string>
+    <string name="crop_flip_v">Отразить В</string>
+    <string name="crop_horizon">Горизонт</string>
+    <string name="adjust_brightness">Яркость</string>
+    <string name="adjust_contrast">Контраст</string>
+    <string name="adjust_saturation">Насыщенность</string>
+    <string name="adjust_warmth">Тепло</string>
+    <string name="adjust_sharpness">Резкость</string>
+    <string name="adjust_vignette">Виньетка</string>
+    <string name="filter_original">Оригинал</string>
+    <string name="filter_vivid">Яркий</string>
+    <string name="filter_warm">Тёплый</string>
+    <string name="filter_cool">Холодный</string>
+    <string name="filter_bw">Ч/Б</string>
+    <string name="filter_vintage">Винтаж</string>
+    <string name="filter_contrast">Контрастный</string>
+    <string name="filter_cinematic">Кино</string>
+    <string name="markup_brush">Кисть</string>
+    <string name="markup_highlighter">Маркер</string>
+    <string name="markup_mosaic">Мозаика</string>
+    <string name="markup_eraser">Ластик</string>
+    <string name="markup_size">Толщина</string>
+    <string name="text_add">Добавить текст</string>
+    <string name="text_hint">Введите текст</string>
+    <string name="text_scale">Размер текста</string>
+    <string name="editor_saved_copy">Сохранено как копия</string>
+    <string name="editor_replaced">Оригинал обновлён</string>
+    <string name="editor_save_error">Не удалось сохранить фото</string>
+
+    <!-- Video Editor -->
+    <string name="video_editor_title">Редактор видео</string>
+    <string name="video_trim">Обрезка</string>
+    <string name="video_start">Начало</string>
+    <string name="video_end">Конец</string>
+    <string name="video_mute">Отключить звук</string>
+    <string name="video_volume">Громкость</string>
+    <string name="video_export">Сохранить видео</string>
+    <string name="video_exporting">Экспорт видео… %1$d%%</string>
+    <string name="video_export_success">Новое видео сохранено в Галерею</string>
+    <string name="video_export_error">Ошибка экспорта видео: %1$s</string>
+
+    <!-- Search & Smart Features -->
+    <string name="search_placeholder">Поиск по содержимому или имени…</string>
+    <string name="search_indexing_progress">Индексация фото: %1$d / %2$d</string>
+    <string name="search_indexed_count">Проиндексировано фото: %1$d</string>
+    <string name="search_reindex">Переиндексировать</string>
+    <string name="search_translating">Перевод запроса…</string>
+    <string name="search_suggestions">Подсказки</string>
+    <string name="search_recent">Недавние</string>
+    <string name="search_empty_title">Поиск по вашей медиатеке</string>
+    <string name="search_empty_subtitle">Ищите объекты, сцены и имена файлов с помощью локальной ИИ-индексации.</string>
+    <string name="search_no_results">Подходящих фото не найдено</string>
+
+    <!-- OCR -->
+    <string name="ocr_title">Распознанный текст</string>
+    <string name="ocr_processing">Распознавание текста…</string>
+    <string name="ocr_no_text">На этом фото текст не найден.</string>
+    <string name="ocr_try_cloud_cyrillic">Распознать кириллицу через Gemini</string>
+    <string name="ocr_copy_all">Копировать всё</string>
+    <string name="ocr_copied">Скопировано в буфер обмена</string>
+
+    <!-- Cutout / Subject Segmentation -->
+    <string name="cutout_title">Вырезание объекта</string>
+    <string name="cutout_processing">Выделение объекта…</string>
+    <string name="cutout_bg_transparent">Прозрачный PNG</string>
+    <string name="cutout_bg_blur">Размытие фона</string>
+    <string name="cutout_bg_color">Цветной фон</string>
+    <string name="cutout_save">Сохранить результат</string>
+    <string name="cutout_saved">Вырезанное фото сохранено</string>
+    <string name="cutout_failed">Не удалось выделить объект: %1$s</string>
+
+    <!-- Cloud AI (Gemini) -->
+    <string name="cloud_consent_title">Облачная обработка ИИ</string>
+    <string name="cloud_consent_body">Фото будет отправлено в Google для обработки. Файлы из Приватного альбома никогда не отправляются в облако. Облачный ИИ можно отключить в настройках.</string>
+    <string name="cloud_consent_accept">Продолжить</string>
+    <string name="cloud_consent_decline">Отмена</string>
+    <string name="cloud_disabled_error">Облачные ИИ-функции отключены в настройках.</string>
+    <string name="cloud_no_network">Нет подключения к интернету. Проверьте сеть и попробуйте снова.</string>
+    <string name="cloud_timeout">Превышено время ожидания ответа. Попробуйте снова.</string>
+    <string name="cloud_rate_limit">Достигнут лимит запросов. Попробуйте позже.</string>
+    <string name="cloud_private_blocked">Фото из Приватного альбома не могут отправляться в облако.</string>
+    <string name="ai_eraser_title">ИИ-ластик</string>
+    <string name="ai_eraser_hint">Закрасьте объект, который нужно удалить</string>
+    <string name="ai_eraser_run">Удалить объект</string>
+    <string name="ai_expand_title">Расширение кадра</string>
+    <string name="ai_expand_aspect">Пропорции</string>
+    <string name="ai_expand_sides">Стороны расширения</string>
+    <string name="ai_expand_all">Все стороны</string>
+    <string name="ai_expand_horizontal">Слева и справа</string>
+    <string name="ai_expand_vertical">Сверху и снизу</string>
+    <string name="ai_expand_run">Расширить кадр</string>
+    <string name="ai_processing">Обработка с помощью Gemini…</string>
+    <string name="ai_apply">Применить</string>
+    <string name="ai_cancel">Отменить</string>
+
+    <!-- Private Album -->
+    <string name="private_title">Приватный альбом</string>
+    <string name="private_locked_title">Приватный альбом защищён</string>
+    <string name="private_locked_subtitle">Подтвердите вход по биометрии или PIN-коду/паролю устройства.</string>
+    <string name="private_unlock">Разблокировать</string>
+    <string name="private_warning_title">Важное предупреждение</string>
+    <string name="private_warning_body">Приватные файлы зашифрованы и хранятся внутри приложения. При удалении приложения эти файлы пропадут навсегда.</string>
+    <string name="private_warning_ack">Понятно</string>
+    <string name="private_empty">Приватных файлов пока нет. Переместите фото или видео из галереи.</string>
+    <string name="private_export">Вернуть в галерею</string>
+    <string name="private_exported">Возвращено в галерею</string>
+    <string name="private_moved">Перемещено в Приватный альбом</string>
+    <string name="private_auth_failed">Аутентификация не пройдена или отменена</string>
+
+    <!-- Free Up Space -->
+    <string name="cleanup_title">Освободить место</string>
+    <string name="cleanup_scanning">Анализ хранилища…</string>
+    <string name="cleanup_total_reclaimable">Можно освободить: %1$s</string>
+    <string name="cleanup_duplicates">Точные дубликаты</string>
+    <string name="cleanup_large_videos">Самые большие видео</string>
+    <string name="cleanup_screenshots">Скриншоты</string>
+    <string name="cleanup_move_selected_trash">В корзину (%1$s)</string>
+    <string name="cleanup_confirm_title">Переместить в корзину?</string>
+    <string name="cleanup_confirm_body">Переместить выбранные файлы (%1$d, %2$s) в корзину? Их можно восстановить в течение 14 дней.</string>
+    <string name="cleanup_empty">Память уже очищена!</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme">Тема оформления</string>
+    <string name="theme_system">Системная</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_cloud_ai">Облачные ИИ-функции (Gemini)</string>
+    <string name="settings_cloud_ai_desc">Разрешить отправку обычных фото в Google для ИИ-ластика, расширения кадра и OCR кириллицы.</string>
+    <string name="settings_search_index">Индекс умного поиска</string>
+    <string name="settings_reindex_now">Переиндексировать библиотеку</string>
+    <string name="common_cancel">Отмена</string>
+    <string name="common_confirm">Подтвердить</string>
+    <string name="common_retry">Повторить</string>
+    <string name="common_close">Закрыть</string>
+</resources>

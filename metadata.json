@@ -1,0 +1,6 @@
+{
+  "name": "Gallery",
+  "description": "Native Android photo and video gallery with non-destructive photo/video editors, on-device ML Kit search/OCR/segmentation, private encrypted album, storage cleanup, and Gemini AI editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
